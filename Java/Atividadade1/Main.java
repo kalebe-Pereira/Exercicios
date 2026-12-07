@@ -15,6 +15,14 @@ public class Main {
         curso.nome = "Análise e Desenvolvimento de Sistemas";
         curso.codigo = 220;
         curso.cargaHoraria = 1024;
+
+        Turma turma = new Turma();
+
+        turma.curso = curso;
+        turma.professor = professor;
+        turma.codigo = 9999999;
+        turma.adicionarAluno(aluno);
+        turma.exibirTurma();
         
     }
 }
