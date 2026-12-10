@@ -1,6 +1,6 @@
 package Atividadade1;
 
-public class Professor {
+public class Professor extends Avaliacao{
 
     String nome;
     String especialidade;
