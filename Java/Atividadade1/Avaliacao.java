@@ -1,11 +1,11 @@
 package Atividadade1;
 
 public class Avaliacao {
-    private float nota;
+    private double nota;
     private String decricao;
 
 
-    public void atribuirNota(float valor)
+    public void atribuirNota(double valor)
     {
         if(valor >= 0 && valor <=10)
         {
@@ -13,7 +13,7 @@ public class Avaliacao {
         }
     }
 
-    public float getNota()
+    public double getNota()
     {
         return nota;
     }
