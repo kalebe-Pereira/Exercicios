@@ -44,7 +44,7 @@ A área de TI exige segurança: alunos, professores e administradores têm acess
 
     Desafio:
     Criar uma interface de Autenticação com o método autenticar(login, senha).
-    Implementar em Aluno, Professor e Administrador.
+    Implementar em Aluno e Professor.
     Criar uma classe abstrata Usuario para generalizar atributos comuns.
     
     

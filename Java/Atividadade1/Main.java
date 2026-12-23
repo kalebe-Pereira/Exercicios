@@ -19,7 +19,6 @@ public class Main {
 
         Turma turma = new Turma(987, professor, cursoPresencial);
         turma.adicionarAluno(aluno);
-
         turma.exibirTurma();
     }
 }
